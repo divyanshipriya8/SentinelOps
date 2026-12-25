@@ -1,24 +1,22 @@
-# SentinelOps
-AI Safety Monitoring System for factories.
+﻿# SentinelOps
 
-## Problem
-Workers enter danger zones near machines and get injured.
+The camera watches. If a person enters the danger zone, the alert goes off.
 
-## Solution
-Live camera + YOLO AI detects persons. If a person enters
-the red danger zone, instant ALERT with red border.
+## What does it do?
+Factories and construction sites have areas where entering
+is dangerous. SentinelOps uses a camera to detect people
+in real time, and if someone enters the danger zone, it
+instantly shows a red ALERT and counts how many times
+it happened.
 
-## Features
-- Live person detection
-- Danger zone alert
-- Person count, alert count, live clock
+- Person inside = ALERT
+- Person outside = SAFE
+
+## Built with
+- Python
+- OpenCV (for the camera)
+- YOLOv8 (for detecting people)
 
 ## How to run
-pip install -r requirements.txt
 python step4_final.py
-
-## Steps
-step1_camera.py - live camera
-step2_person.py - person detection
-step3_danger_zone.py - danger zone alert
-step4_final.py - final dashboard
+Press q to quit.
