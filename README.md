@@ -28,4 +28,5 @@ python step6_final.py
 - step5_real.py - helmet detection
 - step6_final.py - person + helmet + danger zone combined
 
-- **step7_siren.py**: Danger zone me koi aaya to siren bajta hai, 3 second tak baj ke khud band ho jata hai.
+- **step7_siren.py**: Plays a siren when someone enters the danger zone or has no helmet. The siren rings for 3 seconds, then stops on its own.
+- **step8_snapshot.py**: Same as step7, plus it saves a snapshot photo with the date and time whenever an alert starts.
