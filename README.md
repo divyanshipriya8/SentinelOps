@@ -27,3 +27,5 @@ python step6_final.py
 - step4_final.py - dashboard
 - step5_real.py - helmet detection
 - step6_final.py - person + helmet + danger zone combined
+
+- **step7_siren.py**: Danger zone me koi aaya to siren bajta hai, 3 second tak baj ke khud band ho jata hai.
